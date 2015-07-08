@@ -1,131 +1,262 @@
-Mod List:
+Mod List and Permissions:
 
--Automagy - Tuhljin
+**Automagy** - Tuhljin
 
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2125369
 
--Backpack - Eydamos
+**Backpack** - Eydamos
 
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1286124
 
--BiblioCraft - Nuchaz
+Permissions:
+_You are allowed to use backpacks mod in your modpack when you fullfill the following points:_
+_- You have to give credits to the author of this mod and you have to show a link pointing to this thread._
+_- You are not allowed to make money with your modpack (adf.ly or similar); PayPal donations are allowed._
+_- Make sure you have read and understand the license (can be found in the zip)_
+
+**Baubles** - Azanor
+
+http://www.minecraftforum.net/topic/2535073
+
+Permission:
+_The code of “Baubles for Minecraft” in source or binary form is the intellectual property of Azanor. See below for copyright, terms and conditions. However, due to the nature of this library it will be used by many other mods. Thus, go wild_
+
+**BiblioCraft** - Nuchaz
 
 http://bibliocraftmod.com/
 
--Blood Magic - WayofTime
+Permission:
+_As long as you provide proper credit to me for my work(s) and have a link back to www.bibliocraftmod.com, you can use my mod(s) in your mod pack._
+
+**Blood Magic** - WayofTime
 
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1290532
 
--Botania - Vazkii
+Permission:
+_I love modpacks - I always have, and probably always will. You have my permission to include this mod in any form of modpack that you decide to put it in. If it is for a family server? Go ahead. Large public server? Be my guest. Publicly released full-fledged modpack? The more the merrier, but don't forget the popcorn! You can use this mod in any modpack, and you do not need to alert me to this. However, I do like to keep tabs on the communities to mainly fix bugs - the more mods that this mod is used with, the more likely there will be bugs. So, if you wish to include this, as a simple formality just let me know so that I can break out the champagne! If you are not legal, though, I suppose a bottle of soda water will suffice._
+
+**Botania** - Vazkii
 
 http://botaniamod.net/
 
--Carpenter's Blocks - Mineshopper
+Permission:
+http://botaniamod.net/license.php
+
+**Carpenter's Blocks** - Mineshopper
 
 http://www.carpentersblocks.com/
 
--Chicken Chunks - Chickenbones
+Permission:
+_You're automatically granted permission to include this mod in a modpack._
+
+http://www.carpentersblocks.com/
+
+**Chicken Chunks** - Chickenbones
 
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956
 
 Permission:
 _You are welcome to include any of my mods in modpacks as long as you provide credit. My name and a link to this page is fine._
 
--Chisel 2 - AUTOMATIC_MAIDEN, pokefenn, TheCricket26
+**Chisel 2** - AUTOMATIC_MAIDEN, pokefenn, TheCricket26
 
 http://minecraft.curseforge.com/mc-mods/225236-chisel-2
 
--Code Chicken Core - Chickenbones
+Permission:
+_Chisel is free to use in any modpacks, without permission._
+
+**Code Chicken Core** - Chickenbones
 
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956
 
 Permission:
 _You are welcome to include any of my mods in modpacks as long as you provide credit. My name and a link to this page is fine._
 
--Custom Main Menu - Lumien
+**Custom Main Menu** - Lumien
 
 http://minecraft.curseforge.com/mc-mods/226406-custom-main-menu
 
--Damage Indicators - rich1051414
+Permission:
+_Please notify me when you use this mod in a modpack, you don't have to wait for an answer (There won't actually be an answer unless you ask me something) just send me the name of your pack. _
+
+**Damage Indicators** - rich1051414
 
 http://www.minecraftforum.net/topic/1536685
 
 Permission:
 _Distribution unmodified versions of this mod in modpacks is allowed, as long as full credit goes to rich1051414, and is expressed in the credits with a link back to this forum post._
 
--DecoCraft 2 - RazzleberryFox
+**DecoCraft 2** - RazzleberryFox
 
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1292016
 
--Fast Leaf Decay - Olafski
+**Fast Leaf Decay** - Olafski
 
 http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay
 
--Forbidden Magic - SpitefulFox
+Permission:
+_Feel free to add this mod to your pack. No permission required! I would appreciate a line in the comments though._
+
+**Forbidden Magic** - SpitefulFox
 
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/1445828
 
--Inventory Tweaks - Kobata
+Permission:
+_I like modpacks. A lot. Like, I can't even remember the last time I played a single mod by itself. I grant blanket permission to use my mod in any modpack, but reserve the right to change my mind.Keep in mind that my mod requires Thaumcraft to run and I do not have the authority to grant permission for that._
+
+**Inventory Tweaks** - Kobata
 
 http://inventory-tweaks.readthedocs.org/
 
 Permission:
 _Inventory Tweaks, being under the MIT License, is frequently used in modpacks. Feel free to redistribute it! My only request is to provide a link to either this thread or the mod's website._
 
--Iron Chests - cpw, ProgWML6
+**Iron Chests** - cpw, ProgWML6
 
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1280827
 
 https://github.com/progwml6/ironchest
 
--Journey Map - Techbrew
+Permission:
+_This mod is now officially open source, licensed under the GPL version 3._
+
+**Journey Map** - Techbrew
 
 http://journeymap.techbrew.net
 
--NEIIntegration - Tonius
+Permissions:
+http://journeymap.techbrew.net/help/modpacks/
+
+**NEIIntegration** - Tonius
 
 http://minecraft.curseforge.com/mc-mods/225251-nei-integration
 
--NEI - Chickenbones
+Permission:
+_'MIT License' means that you're free to include this in your modpack. Do it up._
+
+**Not Enough Items** - Chickenbones
 
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956
 
 Permission:
 You are welcome to include any of my mods in modpacks as long as you provide credit. My name and a link to this page is fine.
 
--Open Blocks - OpenMods
+**Open Blocks** - OpenMods
+
+**Openmods Lib** - OpenMods
 
 http://www.openmods.info/
 
--Openmods Lib - OpenMods
+Permission:
+_Yes, you're more than welcome to use OpenBlocks in your mod pack_ http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1291207-
 
-http://www.openmods.info/
+**Railcraft** - CovertJaguar
 
--Railcraft
+http://railcraft.info/
 
--Steve's Workshop
+http://railcraft.info/wiki
 
--Storage Drawers
+Permission:
+http://railcraft.info/wiki/info:license
 
--Thaumcraft
+**Steve's Workshop** - Vswe
 
--Thaumcraft NEI Plugins
+http://minecraft.curseforge.com/mc-mods/223173-steves-workshop
 
--Thaumic Exploration
+Permission:
+_License: MIT License_
 
--Thaumic Tinkerer
 
--Travelers Gear
+**Storage Drawers**
 
--Twilight Forest
+http://minecraft.curseforge.com/mc-mods/223852-storage-drawers
 
--Waila
+Permission:
+_License: MIT License_
 
--Waila Harvestability
+**Thaumcraft**
 
--Wawla
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1292130
 
--Witchery
+Permission:
+_The code of “Thaumcraft for Minecraft” in source or binary form is the intellectual property of Azanor. See below for copyright, terms and conditions.As a habit I ignore every PM in regards to mod-packs - both private and public. Everything you need to know about them is listed here.You want Thaumcraft in your mod pack? All you need to meet are five simple conditions: 1. Your mod pack needs a link back to this forum post. 2. You cannot make any money off of the mod pack. 3. You cannot claim that you made any part of the mod, and you must give credit to the author of the mod (Azanor). 4. If I ever ask you to remove my mod from your pack, for whatever reason, you do so. 5. Handle any queries and bug reports internally first. This is one of the main reasons I had such a strict anti-modpack policy for such a long time - people using modpacks would come here posting errors that have nothing to do with my mod or that have been fixed ages ago, but still occurs in the modpack because it is using an older version.If these five conditions are met, then you have my permission to use it in a mod pack._
 
--Witching Gadgets
+**Thaumcraft NEI Plugins** - DjGainnuzz
 
+http://www.curse.com/mc-mods/minecraft/225095-thaumcraft-nei-plugin
+
+Permission:
+_You have my permission to include "Thaumcraft NEI Plugin" in any modpack, public or private, provided that credit is given, the source files are not modified and the overall mod pack is distributed free of charge._
+
+**Thaumic Exploration**
+
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/1445786
+
+Permission:
+_Bah do whatever I've received way too many notifications_
+
+**Thaumic Tinkerer**
+
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1289299
+
+Permission:
+_Thaumic Tinkerer by Pixlepix is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported LicenseIf you want to do anything with this mod besides playing it, you should have a look at what it says. For modpacks, refer to the license under the Thaumcraft 4 thread, since my mod depends on it. You can distribute TT in modpacks at will, but Thaumcraft is a different matter._
+
+**Travelers Gear**
+
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2221178
+
+Permission:
+_Q: "Can I use this in a modpack?"_
+_A: "Absolutely! The more people get to enjoy my mods, the happier I am!^^ But please do tell me when you do, because I like keeping up with how the mod is spreading :D_
+_Also, please do the favour to credit me as BluSunrize, as that is the alias I go by on the Internet these days."_
+
+**Twilight Forest** - Benimatic
+
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1276258
+
+Permission:
+_Please note that I don't usually have the time to respond to mod pack requests (or private messages in general)._
+
+_You have permission to include the Twilight Forest mod in any mod pack, as long as the following conditions are met:_
+
+    _Provide a link to this forum post_
+
+    _Properly credit the author, Benimatic_
+
+    _You cannot make any money off of the mod pack_
+
+    _Remove the mod from your pack if I specifically request it_
+
+**Waila** - ProfMobius
+
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1289765
+
+Permission:
+_Waila (and all my mods) is distributed under the Apache 2.0 license. It has been for a while. This license means that you can do whatever you want with it (more or less). Also, FTB got a blanket license to include Waila and all my mods in their packs._
+
+**Waila Harvestability** - squeek502
+
+http://minecraft.curseforge.com/mc-mods/79287-waila-harvestability
+
+Permission:
+_You are welcome to add this mod to any modpack you'd like._
+
+**Wawla** - Darkhax
+
+http://minecraft.curseforge.com/mc-mods/224712-wawla-what-are-we-looking-at
+
+Permission:
+_If your mod is distributed through curse mod packs you do not need to worry about mod permissions for this mod. If you want to distribute through other means (technic, atl, direct) then you may use this mod in your mod pack under the condition that the pack is freely available to everyone (not for sale, or behind ad wall) and credit is given._
+
+**Witchery** - Emoniph
+
+https://sites.google.com/site/witcherymod
+
+**Witching Gadgets**
+
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2371563
+
+Permission:
+_Q.: Can I use this in a modpack?_
+_A.: Yes! Absolutely! Please do! As long as you don't monetize my content, because that's kinda illegal ;D_
