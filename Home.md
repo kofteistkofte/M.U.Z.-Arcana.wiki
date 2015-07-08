@@ -91,7 +91,7 @@ _Distribution unmodified versions of this mod in modpacks is allowed, as long as
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1292016
 
 Permission:
-_If you want to use it for a modpack, include a link to this thread http://www.razzleberri.es/decocraft/_
+http://i3.minus.com/ibgPvWWrM9r53W.PNG
 
 **Fast Leaf Decay** - Olafski
 
