@@ -77,7 +77,7 @@ _You are welcome to include any of my mods in modpacks as long as you provide cr
 http://minecraft.curseforge.com/mc-mods/226406-custom-main-menu
 
 Permission:
-_Please notify me when you use this mod in a modpack, you don't have to wait for an answer (There won't actually be an answer unless you ask me something) just send me the name of your pack. _
+_Please notify me when you use this mod in a modpack, you don't have to wait for an answer (There won't actually be an answer unless you ask me something) just send me the name of your pack._
 
 **Damage Indicators** - rich1051414
 
@@ -223,13 +223,13 @@ _Please note that I don't usually have the time to respond to mod pack requests 
 
 _You have permission to include the Twilight Forest mod in any mod pack, as long as the following conditions are met:_
 
-    _Provide a link to this forum post_
+    Provide a link to this forum post
 
-    _Properly credit the author, Benimatic_
+    Properly credit the author, Benimatic
 
-    _You cannot make any money off of the mod pack_
+    You cannot make any money off of the mod pack
 
-    _Remove the mod from your pack if I specifically request it_
+    Remove the mod from your pack if I specifically request it
 
 **Waila** - ProfMobius
 
