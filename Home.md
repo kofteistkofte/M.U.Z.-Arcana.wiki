@@ -259,6 +259,27 @@ _If your mod is distributed through curse mod packs you do not need to worry abo
 
 https://sites.google.com/site/witcherymod
 
+Permission:
+_The code and other assets of the Witchery Mod for Minecraft, in source and binary form, are the intellectual property of Emoniph. See below for copyright, terms and conditions._
+
+_As long as all of the following conditions are met, you may include the Witchery Mod for Minecraft in your mod pack:_
+
+    _PM me on this forum to indicate your intent to add Witchery to your mod pack and include the name of the mod pack with a link to it. (I am interested, but I probably will not respond to your PM, DO NOT post in the thread)_
+
+    _You must give very visible credit to the author of the mod: Emoniph._
+
+    _You cannot claim that you made any part of the Witchery mod._
+
+    _Your mod pack must provide a link back to this forum post._
+
+    _You (and any affiliates) cannot make money off of, or as a result of, the mod pack._
+
+    _If you are asked by me to remove the mod from your mod pack (via email, PM on this forum, notice on this post, or otherwise), you will do so within thirty days. After such notice you (and your affiliates) may no longer add Witchery to any mod pack until explicit permission is subsequently given._
+
+    _These conditions may change from time to time without notice and you will ensure you remain in compliance with them._
+
+    _You and your users will agree to, and abide by, the Terms & Conditions in the following section._
+
 **Witching Gadgets**
 
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2371563
