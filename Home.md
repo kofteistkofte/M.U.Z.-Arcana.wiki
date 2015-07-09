@@ -4,6 +4,9 @@ Mod List and Permissions:
 
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2125369
 
+Permission:
+http://i1.minus.com/i23rGxvmHa4z4.PNG
+
 **Backpack** - Eydamos
 
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1286124
