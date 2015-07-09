@@ -1,4 +1,3 @@
-Mod List and Permissions:
 
 **Automagy** - Tuhljin
 
