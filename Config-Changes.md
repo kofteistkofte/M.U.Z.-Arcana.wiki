@@ -20,4 +20,4 @@
 
 **Witching Gadgets**
 
-*Disabled clusters and nuggets (There is no need for them. This pack only have vanilla and Thaumcraft ores)
+* Disabled clusters and nuggets (There is no need for them. This pack only have vanilla and Thaumcraft ores)
