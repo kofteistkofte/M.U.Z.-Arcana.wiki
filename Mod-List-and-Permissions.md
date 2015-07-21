@@ -116,6 +116,13 @@ http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1292016
 Permission:
 http://i3.minus.com/ibgPvWWrM9r53W.PNG
 
+**Ender Storage** - Chickenbones
+
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956
+
+Permission:
+_You are welcome to include any of my mods in modpacks as long as you provide credit. My name and a link to this page is fine._
+
 **Fast Leaf Decay** - Olafski
 
 http://minecraft.curseforge.com/mc-mods/230976-fastleafdecay
