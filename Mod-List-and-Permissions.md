@@ -5,6 +5,13 @@ http://wiki.vex.tty.sh/start
 Permission:
 _License: MIT License_
 
+**Armor Status HUD** - bspkrs
+
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1282347
+
+Permission:
+_These mods are released under the Creative Commons Share Alike non-commercial License. They are allowed to be used in mod packs as long as I receive credit and the URL of this forum thread is provided. No adf.ly links. Do not post these mods on other sites._
+
 **Automagy** - Tuhljin
 
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2125369
@@ -49,6 +56,14 @@ http://botaniamod.net/
 
 Permission:
 http://botaniamod.net/license.php
+
+
+**bspkrsCore** - bspkrs
+
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1282347
+
+Permission:
+_These mods are released under the Creative Commons Share Alike non-commercial License. They are allowed to be used in mod packs as long as I receive credit and the URL of this forum thread is provided. No adf.ly links. Do not post these mods on other sites._
 
 **Carpenter's Blocks** - Mineshopper
 
