@@ -1,3 +1,9 @@
+**Asielib** - Asie
+
+http://wiki.vex.tty.sh/start
+
+Permission:
+_License: MIT License_
 
 **Automagy** - Tuhljin
 
@@ -125,6 +131,13 @@ https://github.com/progwml6/ironchest
 Permission:
 _This mod is now officially open source, licensed under the GPL version 3._
 
+**Iron Chest Minecarts** - ganymedes01
+
+http://minecraft.curseforge.com/mc-mods/224989-iron-chest-minecarts
+
+Permission:
+_Feel free to use this mod in your modpack (public or private) as long as you credit me and the authors or Iron Chest. A link back to this page would also be nice but not required._
+
 **Journey Map** - Techbrew
 
 http://journeymap.techbrew.net
@@ -163,6 +176,14 @@ http://railcraft.info/wiki
 
 Permission:
 http://railcraft.info/wiki/info:license
+
+**Statues** - Asie, AUTOMATIC_MAIDEN
+
+http://wiki.vex.tty.sh/start
+
+Permission:
+_This mod is available under GPL2._
+_You are allowed to include it into mod packs of any kind, without asking for permission._
 
 **Steve's Workshop** - Vswe
 
