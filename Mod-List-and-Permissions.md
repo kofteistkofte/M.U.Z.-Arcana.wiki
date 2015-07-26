@@ -250,6 +250,14 @@ http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1289299
 Permission:
 _Thaumic Tinkerer by Pixlepix is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported LicenseIf you want to do anything with this mod besides playing it, you should have a look at what it says. For modpacks, refer to the license under the Thaumcraft 4 thread, since my mod depends on it. You can distribute TT in modpacks at will, but Thaumcraft is a different matter._
 
+**Translocators** - Chickenbones
+
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956
+
+Permission:
+_You are welcome to include any of my mods in modpacks as long as you provide credit. My name and a link to this page is fine._
+
+
 **Travelers Gear**
 
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2221178
