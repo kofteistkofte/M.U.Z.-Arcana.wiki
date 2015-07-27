@@ -21,3 +21,6 @@
 **Witching Gadgets**
 
 * Disabled clusters and nuggets (There is no need for them. This pack only have vanilla and Thaumcraft ores)
+
+**Extra Utilities**
+* Disabled items: Colored Blocks, Conveyors, Cursed Earth, Ender Collector, Ender Quarry, Ender Marker, Ender Pump, Etereal Block, Generators, Peaceful Table, Portals, QED, Transfer nodes, Transfer Pipes, Angel Ring, Unstable Ingot tools, Paint Brush, Scanner, Sonar Goggles, Soul, Unstable Ingot, Sigil, Watering Can
