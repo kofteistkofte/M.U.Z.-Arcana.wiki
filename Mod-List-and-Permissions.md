@@ -120,6 +120,13 @@ http://i3.minus.com/ibgPvWWrM9r53W.PNG
 
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956
 
+**Extra Utilities** - 
+
+http://www.curseforge.com/projects/225561/
+
+Permission:
+_You have my permission to use include this mod in any modpack, public or private, provided that credit is given, the source code is not modified and the overall mod pack is distributed free of charge._
+
 Permission:
 _You are welcome to include any of my mods in modpacks as long as you provide credit. My name and a link to this page is fine._
 
