@@ -174,6 +174,20 @@ http://journeymap.techbrew.net
 Permissions:
 http://journeymap.techbrew.net/help/modpacks/
 
+**MineTweaker 3** - StanH
+
+http://minetweaker3.powerofbytes.com/
+
+Permission:
+_The mod can be used in any modpack as long as it is provided for free. Paid links, display on advertisement sites or otherwise using the mod for profit without written permission is strictly forbidden._
+
+**MmodTweaker 3** - jaredlll08
+
+http://minecraft.curseforge.com/mc-mods/220954-modtweaker
+
+Permission:
+_License: MIT License_
+
 **NEIIntegration** - Tonius
 
 http://minecraft.curseforge.com/mc-mods/225251-nei-integration
