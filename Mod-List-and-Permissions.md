@@ -174,6 +174,13 @@ http://journeymap.techbrew.net
 Permissions:
 http://journeymap.techbrew.net/help/modpacks/
 
+**MapWriter 2** MapWriter, VectronDiablon
+
+http://www.curse.com/mc-mods/minecraft/231387-mapwriter-2
+
+Permission:
+_Both MapWriter and AnvilMapper are open-source. Use the code from each in your own mods indiscriminately. You may also redistribute either in your own Mod Packs. I don't care about credit. _
+
 **MineTweaker 3** - StanH
 
 http://minetweaker3.powerofbytes.com/
