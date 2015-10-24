@@ -218,6 +218,13 @@ http://www.openmods.info/
 Permission:
 _Yes, you're more than welcome to use OpenBlocks in your mod pack_ http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1291207-
 
+**Project Red** - Mr_TJP
+
+http://projectredwiki.com
+
+Permission:
+_GPLv3_
+
 **Railcraft** - CovertJaguar
 
 http://railcraft.info/
@@ -270,6 +277,13 @@ http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods
 
 Permission:
 _Bah do whatever I've received way too many notifications_
+
+**Thaumic Horizons** - TheKentington
+
+http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2361575
+
+Permission:
+_1. Your mod pack must link to this forum post. 2. You cannot directly profit off of the mod pack - although streaming videos are fine and even encouraged. 3. You cannot claim ownership of the mod or any of its elements. 4. Please let me know when you add Thaumic Horizons to any publicly-available mod pack. 5. I reserve the right to alter, remove, or add any conditions for good reasons or on a random whim._
 
 **Thaumic Tinkerer**
 
