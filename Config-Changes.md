@@ -2,6 +2,11 @@
 
 * Disabled auto refill (It's just annoying. If you find that usefull, it's just two clicks...)
 
+**Project Red**
+
+* Changed Red Alloy crafting to Arcane Workbanch with 10 Terra and 10 Ordo
+* Added basic circuit crafting components to Botania's Runic Altar
+
 **Railcraft**
 
 * Disabled steam and electricity
@@ -9,6 +14,10 @@
 * Tracks now crafting in crafting table (It seems when you disable Rolling Machine, this automaicly happens)
 * Disabled poor ores
 * Disabled copper, tin, lead stuff
+
+**Thaumcraft**
+
+* Added infusion recipes: Chunk Loader, Ender Chest (From Ender Storage), Ender Tank, Unstable Ingot
 
 **Thaumic Tinkerer**
 
