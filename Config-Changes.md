@@ -1,7 +1,3 @@
-**Botania:**
-
-* Disabled decay of passive mana generation flowers
-
 **Inventory Tweaks**
 
 * Disabled auto refill (It's just annoying. If you find that usefull, it's just two clicks...)
