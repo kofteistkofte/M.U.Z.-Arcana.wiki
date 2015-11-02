@@ -116,6 +116,13 @@ http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1292016
 Permission:
 http://i3.minus.com/ibgPvWWrM9r53W.PNG
 
+**CMIP / ElacCore** - Elec332
+
+http://www.curse.com/users/Elec332/projects
+
+Permission:
+_Feel free to use this in your modpack._
+
 **Ender Storage** - Chickenbones
 
 http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1279956
@@ -143,13 +150,6 @@ http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods
 
 Permission:
 _I like modpacks. A lot. Like, I can't even remember the last time I played a single mod by itself. I grant blanket permission to use my mod in any modpack, but reserve the right to change my mind.Keep in mind that my mod requires Thaumcraft to run and I do not have the authority to grant permission for that._
-
-**INpure Core** - Denoflions
-
-http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2196459
-
-Permission:
-_I don't care if you're using my mods in a modpack. It is cool, don't worry about it. Go play._
 
 **Inventory Tweaks** - Kobata
 
